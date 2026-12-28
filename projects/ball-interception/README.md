@@ -2,7 +2,7 @@
 
 **Status:** Planned; no implementation or training results yet.
 
-**Objective:** Move a paddle along a rail to intercept and return a rolling ball. Use a single environment to compare sensing, control, learning and training infrastructure.
+**Objective:** Move a paddle along a rail to intercept and return a rolling ball. Use this environment to explore sensing and control, with potential later comparisons of learning methods and training infrastructure.
 
 ## Architecture
 
@@ -18,7 +18,9 @@
 | Techniques | RL (initially SB3), then imitation learning from controller demonstrations, followed by policy distillation |
 | Infra | MuJoCo, OpenCV, Stable Baselines3, Python; later compare CPU and GPU training (e.g. MJX/JAX) |
 
-## Experiments
+## Potential experiments
+
+The [five-day learning plan](../../README.md#five-day-learning-plan) starts with development experiments on existing projects; this project is the focus for Days 4–5. The experiments below are possible project-specific directions, not a five-day schedule.
 
 1. **Sensing:** Inspect ground-truth XYZ and velocity, raw RGB/depth frames, OpenCV detections and reconstructed world coordinates. Compare estimation error under noise or occlusion.
 2. **Actuating:** Compare a mathematical controller and an RL policy on the same interception task.
