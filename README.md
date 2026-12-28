@@ -4,15 +4,7 @@ A hands-on learning lab for robotics. The goal is to understand the components a
 
 ## Mental model
 
-```mermaid
-flowchart TD
-    R[Robotics] --> A[Architecture]
-    R --> D[Development]
-    A --> S[Sensing]
-    A --> C[Actuating]
-    D --> T[Techniques]
-    D --> I[Infra]
-```
+![Robotics: Architecture → Sensing and Actuating; Development → Techniques and Infra](mental-model.svg)
 
 ## Projects
 
