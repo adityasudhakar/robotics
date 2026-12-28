@@ -17,6 +17,31 @@ A hands-on learning lab for robotics. The goal is to understand the components a
 
 The four buckets organize knowledge; project folders organize code. Existing implementations remain in their original repositories and are linked from the relevant project pages. In particular, the [existing MuJoCo repository](https://github.com/adityasudhakar/mujoco) retains its code and history.
 
+## Five-day learning plan
+
+**Strategy:** Keep the architecture constant when experimenting with development. Keep development constant when experimenting with architecture. Within each experiment, change one variable at a time where possible.
+
+Start with development techniques and infrastructure, reusing existing simulations and policies instead of building a new robot. Then explore architecture using the ball-interception project.
+
+| Day | Focus | Experiment | Project |
+| --- | --- | --- | --- |
+| 1 | Development — Techniques | Compare imitation learning (behavior cloning) with reinforcement learning on the same task. | Existing biped or cart-pole |
+| 2 | Development — Techniques | Distill a trained teacher policy into a smaller student; compare model size, inference latency and task success. | Reuse Day 1 environment and/or existing policy |
+| 3 | Development — Infra | Compare CPU and GPU-parallel simulation/training (MuJoCo/SB3 versus MJX/JAX, where available); measure throughput and training time. | Reuse the same task |
+| 4 | Architecture — Sensing | Inspect virtual RGB/depth frames, use OpenCV to estimate XYZ/velocity, compare against simulator ground truth, and introduce noise. | Ball interception |
+| 5 | Architecture — Actuating | Compare a mathematical controller, a learned policy and an LLM calling movement tools, where suitable. | Ball interception |
+
+### Working methodology
+
+1. Understand the component, its inputs and outputs.
+2. Predict the result before running the experiment.
+3. Implement the smallest test needed.
+4. Inspect raw data and intermediate outputs, not just the final result.
+5. Change a parameter and measure its effect.
+6. Record observations, results and learnings in the project README; review before proceeding.
+
+Understanding is the primary deliverable. A working robot is a byproduct.
+
 ## Project README format
 
 - **Objective**
@@ -26,4 +51,3 @@ The four buckets organize knowledge; project folders organize code. Existing imp
 - **Results:** measured outcomes, including failures
 - **Learnings:** what we now understand
 
-For new experiments: understand the inputs and outputs, predict the result, implement a small test, inspect intermediate data, vary one thing at a time, and record what was learned before proceeding.
